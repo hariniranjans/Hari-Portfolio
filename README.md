@@ -12,4 +12,4 @@ A personal portfolio built using **Vite + React + TypeScript**, showcasing my pr
 Vite, React, TypeScript, Tailwind CSS
 
 ## 🌍 Live Demo
-[https://yourusername.github.io/hari-portfolio](https://yourusername.github.io/hari-portfolio)
+[https://yourusername.github.io/hari-portfolio](https://hariniranjans.github.io/hari-portfolio)
