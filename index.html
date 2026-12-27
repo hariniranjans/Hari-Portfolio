@@ -1,213 +1,373 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hari Niranjan S | Data Analyst Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="index.css">
-<script type="importmap">
-{
-  "imports": {
-    "react": "https://aistudiocdn.com/react@^19.2.0",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
-    "react/": "https://aistudiocdn.com/react@^19.2.0/",
-    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0",
-    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.546.0"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060e17">
+  <meta name="description" content="Hari Niranjan S, data analyst and database developer based in Kerala, India. Explore relational database design, SQL development, Power BI dashboards and Python projects.">
+  <title>Hari Niranjan S | Data Analyst &amp; Database Developer</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/dm-sans-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="./assets/summit.webp" as="image">
+  <link rel="stylesheet" href="./index.css">
+  <noscript><style>
+    @media (max-width:800px) {
+      .topbar { position: static }
+      .nav-row { flex-wrap: wrap; height: auto; padding-block: 12px }
+      .menu-btn { display: none }
+      nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .7rem; position: static; transform: none; width: 100%; order: 1 }
+      nav a { font-size: .92rem; padding-block: .5rem }
+      nav a + a { border: 0 }
+      .hero { padding-top: 0 }
+    }
+  </style></noscript>
+  <script defer src="./portfolio.js"></script>
 </head>
 <body>
-  <header>
-    <div class="container nav-container">
-      <a href="#" class="logo">Hari Niranjan S</a>
-      <nav>
+  <svg class="symbols" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 7.2 5.5a2.1 2.1 0 0 0 2.6 0L20.5 6"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.1-8 12-8 12S4 15.1 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.58 11.58 0 0 0-3.66 22.57c.58.11.79-.25.79-.55v-2.15c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.19 1.78 1.19 1.03 1.77 2.71 1.26 3.37.97.1-.75.41-1.26.74-1.55-2.57-.29-5.27-1.29-5.27-5.73 0-1.26.45-2.3 1.19-3.11-.12-.29-.52-1.47.12-3.06 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.06a4.5 4.5 0 0 1 1.19 3.11c0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.06.79 2.14v3.18c0 .31.21.67.8.55A11.58 11.58 0 0 0 12 .7Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M3.4 1.5h17.2c1.1 0 1.9.8 1.9 1.9v17.2c0 1.1-.8 1.9-1.9 1.9H3.4a1.9 1.9 0 0 1-1.9-1.9V3.4c0-1.1.8-1.9 1.9-1.9ZM5 9v10h3.1V9H5Zm1.6-5A1.83 1.83 0 1 0 6.6 7.66 1.83 1.83 0 1 0 6.6 4Zm3.5 5v10h3.1v-5c0-1.33.34-2.61 1.94-2.61 1.58 0 1.72 1.5 1.72 2.71V19H20v-5.55c0-2.73-.6-4.7-3.7-4.7a3.4 3.4 0 0 0-3.14 1.7H13.1V9h-3Z" fill-rule="evenodd"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="M7 7 2 12l5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="query" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 3 3-3 3m6 0h5"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-6m5 6V4m5 12V8"/></symbol>
+    <symbol id="data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  </svg>
+
+  <a href="#projects" class="skip">Skip to projects</a>
+  <header class="topbar">
+    <div class="container nav-row">
+      <a class="brand" href="#home" aria-label="Hari Niranjan S, home"><img width="57" height="32" src="./assets/mark.svg" alt="HN"></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
       </nav>
+      <div class="nav-actions">
+        <a class="btn resume" href="./Hari_Resume.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Resume</a>
+        <button class="menu-btn" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><svg aria-hidden="true"><use href="#menu"/></svg></button>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero" id="home">
-        <div class="container hero-content">
-            <h1>Hi, I’m Hari Niranjan S</h1>
-            <p class="subtitle">Data Science Intern | Python, Excel, SQL& Power BI | Eager to leverage data for business solutions</p>
-            <div class="hero-buttons">
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=harinjn1441@gmail.com" target="_blank" class="btn btn-primary">Contact Me</a>
-                <a href="./Hari_Resume.pdf" download class="btn btn-secondary">Download Resume</a>
-            </div>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/hariniranjans" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://github.com/hariniranjans" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            </div>
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="landscape" aria-hidden="true">
+        <img src="./assets/summit.webp" alt="" fetchpriority="high" width="2061" height="763">
+        <svg class="trend" viewBox="0 0 2061 763" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="stroke">
+              <stop stop-color="#67ffeb" stop-opacity="0"/><stop offset=".27" stop-color="#62fbe2" stop-opacity=".88"/>
+              <stop offset=".71" stop-color="#73fff1"/><stop offset="1" stop-color="#8dfaf2" stop-opacity=".45"/>
+            </linearGradient>
+            <linearGradient id="under" x2="0" y2="1">
+              <stop stop-color="#3be1cc" stop-opacity=".19"/><stop offset="1" stop-color="#3be1cc" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="guides" gradientUnits="userSpaceOnUse" x2="0" y2="222">
+              <stop stop-color="#a0fff4" stop-opacity=".8"/><stop offset="1" stop-color="#8ff4eb" stop-opacity="0"/>
+            </linearGradient>
+            <g id="node">
+              <path d="M0 4v218" stroke="url(#guides)" stroke-width="1.3" stroke-dasharray="5 6"/>
+              <g class="round"><circle r="11" fill="#4af3db" opacity=".13"/><circle r="5" fill="#76ffee" stroke="#e4fffa" stroke-width="1.5"/></g>
+            </g>
+            <path id="trace" d="M690 525 916 414 1035 431 1150 314 1280 363 1436 268 1518 286 1620 169 1762 230 1860 320 1972 242 2090 268"/>
+          </defs>
+          <path d="M690 525 916 414 1035 431 1150 314 1280 363 1436 268 1518 286 1620 169 1762 230 1860 320 1972 242 2090 268V580H690Z" fill="url(#under)"/>
+          <use href="#trace" fill="none" stroke="#2ff4e2" opacity=".19" stroke-width="6" class="halo"/>
+          <use href="#trace" fill="none" stroke="url(#stroke)" stroke-width="2.2" stroke-linejoin="round"/>
+          <use href="#node" x="916" y="414" opacity=".52"/><use href="#node" x="1035" y="431" opacity=".74"/>
+          <use href="#node" x="1150" y="314"/><use href="#node" x="1280" y="363"/>
+          <use href="#node" x="1436" y="268"/><use href="#node" x="1518" y="286"/>
+          <g transform="translate(1620 169)"><g class="round"><circle r="21" stroke="#8affe9" stroke-width="1.5" fill="#5cfff3" fill-opacity=".12" stroke-opacity=".6"/>
+          <circle r="32" fill="#53fff0" class="glint"/></g></g>
+          <use href="#node" x="1620" y="169"/><use href="#node" x="1762" y="230"/>
+          <use href="#node" x="1860" y="320"/><use href="#node" x="1972" y="242"/>
+        </svg>
+      </div>
+      <div class="container hero-inner">
+        <div class="availability"><i></i>Open to work</div>
+        <h1 id="name">Hari Niranjan S<span>.</span></h1>
+        <p class="role">Data Analyst <span>&amp;</span> <strong>Database Developer</strong></p>
+        <p class="intro">I design relational databases and tune SQL queries. I use Python and Power BI to analyse sales, customer churn and profitability.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects"><svg aria-hidden="true"><use href="#grid"/></svg>View Projects</a>
+          <a class="btn secondary" href="#contact"><svg aria-hidden="true"><use href="#mail"/></svg>Get in Touch</a>
         </div>
-    </section>
-
-    <section id="about">
-      <div class="container">
-        <h2>About Me</h2>
-        <div class="card">
-            <p>I am seeking a Data Scientist position where I can leverage my technical expertise, analytical skills, and problem-solving abilities to drive data-driven insights. My goal is to support strategic decision-making and contribute to organizational success while continuously advancing my professional growth in the field of data analytics and machine learning.</p>
+        <div class="profiles">
+          <a href="https://github.com/hariniranjans" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+          <a href="https://www.linkedin.com/in/hariniranjans" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+          <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg>Ernakulam, India</span>
         </div>
       </div>
     </section>
 
-    <section id="skills">
-      <div class="container">
-        <h2>My Skills</h2>
-        <div class="card">
-            <div class="skill-category">
-                <h4>Programming</h4>
-                <div class="skills-list">
-                    <span>Python</span>
-                    <span>SQL</span>
-                    <span>C</span>
-                    <span>Linux</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h4>Visualization</h4>
-                <div class="skills-list">
-                    <span>Advanced Excel</span>
-                    <span>Power BI</span>
-                </div>
-            </div>
-             <div class="skill-category">
-                <h4>Database</h4>
-                <div class="skills-list">
-                    <span>MySql</span>
-                    <span>Oracle</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h4>Tools</h4>
-                <div class="skills-list">
-                    <span>SQL Developer</span>
-                    <span>PL/SQL Developer</span>
-                    <span>VS Code</span>
-                    <span>GitHub</span>
-                </div>
-            </div>
-             <div class="skill-category">
-                <h4>Concepts</h4>
-                <div class="skills-list">
-                    <span>Data Cleansing</span>
-                    <span>Data Quality</span>
-                    <span>SLA Monitoring</span>
-                </div>
-            </div>
-             <div class="skill-category">
-                <h4>Soft Skills</h4>
-                <div class="skills-list">
-                    <span>Problem Solving</span>
-                    <span>Communication</span>
-                    <span>Teamwork</span>
-                    <span>Adaptability</span>
-                </div>
-            </div>
+    <section class="container projects" id="projects" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Selected Projects<span>.</span></h2>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="analytics" aria-pressed="false">Analytics</button>
+          <button data-filter="database" aria-label="Database Development" aria-pressed="false"><span class="full-label">Database Development</span><span class="small-label">SQL</span></button>
+          <button data-filter="ml" aria-label="Machine Learning" aria-pressed="false"><span class="full-label">Machine Learning</span><span class="small-label">ML</span></button>
+          <button data-filter="ai" aria-pressed="false">AI Apps</button>
         </div>
+      </div>
+      <span class="visually-hidden" id="results" role="status"></span>
+      <div class="project-grid">
+        <article class="project" data-category="analytics">
+          <div class="cover"><img src="./assets/night-owl.webp" width="681" height="375" alt="" decoding="async"></div>
+          <div class="project-copy">
+            <h3>Zippto Night Owl</h3>
+            <p>Free delivery lifted night orders per user by 14.85%. Did those extra orders cover the cost of the offer?</p>
+            <ul class="tags"><li>Python</li><li>Tableau</li><li>A/B Testing</li></ul>
+            <div class="project-links">
+              <button class="read" aria-haspopup="dialog" aria-label="View Zippto Night Owl details" hidden>View case study <svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <a class="repo" href="https://github.com/hariniranjans/Zippto-Night-Owl-Analysis" target="_blank" rel="noopener noreferrer" aria-label="Zippto Night Owl on GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <h3>The question</h3>
+            <p>Zippto piloted midnight grocery deliveries in four cities. I wanted to know whether waiving the delivery fee made the service more sustainable.</p>
+            <h3>How I measured it</h3>
+            <p>I reconciled orders and refunds, converted timestamps to Indian Standard Time, and joined rider and store costs. I kept every assigned user in the experiment, including those who placed no orders.</p>
+            <h3>What I found</h3>
+            <p>Both groups used the same stores, so I first compared contribution before fixed store costs. Free delivery increased orders per person by 14.85%, but contribution per person fell from ₹40.30 to ₹27.82.</p>
+            <h3>My recommendation</h3>
+            <p>Keep the pilot running with the standard fee. In Bengaluru, test a ₹600 minimum basket for free delivery and check whether the additional margin covers the fee.</p>
+            <a href="https://public.tableau.com/views/ZipptoNightOwlAnalysis_17981746988290/ExecutiveOverview" class="btn primary" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true"><use href="#chart"/></svg>View Tableau dashboard</a>
+          </template>
+        </article>
+
+        <article class="project" data-category="database analytics">
+          <div class="cover"><img src="./assets/retail.webp" width="681" height="375" alt="" decoding="async"></div>
+          <div class="project-copy">
+            <h3>Retail Sales with SQL</h3>
+            <p>I built SQL views to identify top-selling products, seasonal trends and regions where sales were running at a loss.</p>
+            <ul class="tags"><li>SQL Views</li><li>CTEs</li><li>Indexing</li></ul>
+            <div class="project-links">
+              <button class="read" aria-haspopup="dialog" aria-label="View Retail Sales with SQL details" hidden>View case study <svg aria-hidden="true"><use href="#plus"/></svg></button>
+            </div>
+          </div>
+          <template>
+            <h3>The question</h3>
+            <p>Which products generated the most revenue, and where did the business lose money?</p>
+            <h3>How I built the reports</h3>
+            <p>I used common table expressions and subqueries to group sales by product and region. Window functions let me rank products within each group and compare performance across periods.</p>
+            <h3>Database development</h3>
+            <p>I created SQL views for recurring reports and used indexes to optimise the queries behind them. That gave the reports a common set of calculations for revenue and profit.</p>
+            <h3>What the reports showed</h3>
+            <p>The reports highlighted high-revenue products, regions operating at a loss and seasonal changes in customer purchases.</p>
+          </template>
+        </article>
+
+        <article class="project" data-category="database ai">
+          <div class="cover"><img src="./assets/podcast.webp" width="681" height="375" alt="" decoding="async"></div>
+          <div class="project-copy">
+            <h3>AI Podcast Studio</h3>
+            <p>I designed a relational database for a podcast app that turns scripts into multi-voice audio and generates cover art.</p>
+            <ul class="tags"><li>Database Design</li><li>Python</li><li>React</li></ul>
+            <div class="project-links">
+              <button class="read" aria-haspopup="dialog" aria-label="View AI Podcast Studio details" hidden>View project <svg aria-hidden="true"><use href="#plus"/></svg></button>
+            </div>
+          </div>
+          <template>
+            <h3>The problem</h3>
+            <p>Recording several voices and preparing cover artwork can make a short podcast time-consuming to produce.</p>
+            <h3>How I built it</h3>
+            <p>I connected a React interface to Python text-to-speech tools so creators could assign different voices to each speaker.</p>
+            <h3>Database design</h3>
+            <p>I designed a normalised schema for users, podcasts and their content. I defined relationships and constraints to keep episodes linked to the right creator and added indexes for retrieving content.</p>
+            <h3>The result</h3>
+            <p>A creator can bring a written script into the platform, use different voices for different speakers and generate a thumbnail for the episode.</p>
+          </template>
+        </article>
+
+        <article class="project" data-category="database analytics">
+          <div class="cover"><img src="./assets/telecom.webp" width="681" height="375" alt="" decoding="async"></div>
+          <div class="project-copy">
+            <h3>Telecom Customer Churn</h3>
+            <p>I used SQL to compare customer churn across contract types, billing methods and lengths of service.</p>
+            <ul class="tags"><li>SQL</li><li>Data Validation</li><li>Reporting</li></ul>
+            <div class="project-links">
+              <button class="read" aria-haspopup="dialog" aria-label="View Telecom Customer Churn details" hidden>View case study <svg aria-hidden="true"><use href="#plus"/></svg></button>
+            </div>
+          </div>
+          <template>
+            <h3>The question</h3>
+            <p>How did churn vary between customers with different contracts, payment methods and time with the provider?</p>
+            <h3>Preparing the data</h3>
+            <p>I used SQL to extract, transform and validate the customer records. I grouped customers by tenure, contract type and billing method to compare churn across groups.</p>
+            <h3>The result</h3>
+            <p>I prepared reporting datasets that could also feed a dashboard or a predictive model. The reports let a retention team compare customer groups before deciding where to investigate further.</p>
+          </template>
+        </article>
+
+        <article class="project" data-category="analytics">
+          <div class="cover"><img src="./assets/cinema.webp" width="681" height="375" alt="" decoding="async"></div>
+          <div class="project-copy">
+            <h3>Movie Analytics Dashboard</h3>
+            <p>An interactive Power BI dashboard exploring ratings, revenue and genre trends across 9,800+ films.</p>
+            <ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
+            <div class="project-links">
+              <button class="read" aria-haspopup="dialog" aria-label="View Movie Analytics Dashboard details" hidden>View case study <svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <a class="repo" href="https://github.com/hariniranjans/Movie-Details-Dashboard" target="_blank" rel="noopener noreferrer" aria-label="Movie Analytics Dashboard on GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <h3>The question</h3>
+            <p>Which genres appear most often in the catalogue, and which ones bring in the most revenue?</p>
+            <h3>How I built it</h3>
+            <p>I prepared the movie data in Power Query, then used DAX to rank genres, calculate average ratings and compare trends over time. Filters let viewers explore language, genre and release year.</p>
+            <h3>What I found</h3>
+            <p>Drama and comedy dominated the film count, while action led revenue at ₹74 billion. The average rating was 6.37. English-language films made up over 95% of this dataset, which limits how far those findings generalise.</p>
+          </template>
+        </article>
+
+        <article class="project" data-category="ml">
+          <div class="cover"><img src="./assets/car.webp" width="681" height="375" alt="" decoding="async"></div>
+          <div class="project-copy">
+            <h3>Used Car Price Prediction</h3>
+            <p>A Streamlit app that estimates a used car’s price from vehicle details using a regression model.</p>
+            <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>Streamlit</li></ul>
+            <div class="project-links">
+              <button class="read" aria-haspopup="dialog" aria-label="View Used Car Price Prediction details" hidden>View project <svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <a class="repo" href="https://github.com/hariniranjans/Used_Car-Price-Prediction" target="_blank" rel="noopener noreferrer" aria-label="Used Car Price Prediction on GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <h3>The question</h3>
+            <p>How can someone get a quick price estimate for a used car without running a Python notebook?</p>
+            <h3>How I built it</h3>
+            <p>I cleaned the data with pandas, one-hot encoded categorical features and trained a linear regression model. I evaluated its fit using the R² score.</p>
+            <h3>The result</h3>
+            <p>I connected the model to a Streamlit form. A user can enter vehicle details, get an estimated price, then change the inputs and compare estimates.</p>
+          </template>
+        </article>
+
+        <article class="project" data-category="analytics">
+          <div class="cover"><img src="./assets/placements.webp" width="681" height="375" alt="" loading="lazy" decoding="async"></div>
+          <div class="project-copy">
+            <h3>Student Placement Analysis</h3>
+            <p>I examined 10,000+ student records to see how academic results and practical experience relate to placements.</p>
+            <ul class="tags"><li>Python</li><li>Pandas</li><li>Seaborn</li></ul>
+            <div class="project-links">
+              <button class="read" aria-haspopup="dialog" aria-label="View Student Placement Analysis details" hidden>View case study <svg aria-hidden="true"><use href="#plus"/></svg></button>
+            </div>
+          </div>
+          <template>
+            <h3>The question</h3>
+            <p>What could a college look at beyond grades when planning placement training?</p>
+            <h3>How I analysed it</h3>
+            <p>I handled missing values, checked outliers with the interquartile range and encoded categories. Box plots, pair plots and correlation heatmaps helped compare groups.</p>
+            <h3>What I found</h3>
+            <p>CGPA, internship experience, communication skills and completed projects were all associated with placement outcomes. These patterns give a placement team a starting point for testing support programmes.</p>
+          </template>
+        </article>
+
+        <article class="project" data-category="ai">
+          <div class="cover"><img src="./assets/study.webp" width="681" height="375" alt="" loading="lazy" decoding="async"></div>
+          <div class="project-copy">
+            <h3>Student Support Chatbot</h3>
+            <p>A retrieval-based chatbot that helps students find answers to academic questions in existing web content.</p>
+            <ul class="tags"><li>Python</li><li>NLP</li><li>Web Scraping</li></ul>
+            <div class="project-links">
+              <button class="read" aria-haspopup="dialog" aria-label="View Student Support Chatbot details" hidden>View project <svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <a class="repo" href="https://github.com/hariniranjans/Edu_support_BOT" target="_blank" rel="noopener noreferrer" aria-label="Student Support Chatbot on GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <h3>The problem</h3>
+            <p>Students often have to search several pages to answer a single academic question. I wanted to make that information easier to find.</p>
+            <h3>How I built it</h3>
+            <p>I collected academic material from web pages and used natural language processing to match questions with relevant content.</p>
+            <h3>The result</h3>
+            <p>Students can type a question in everyday language and get an answer from the collected material. The coverage of that material determines what the bot can answer.</p>
+          </template>
+        </article>
       </div>
     </section>
 
-    <section id="projects">
-      <div class="container">
-        <h2>Projects</h2>
-        <div class="projects-grid">
-           <div class="project-card card">
-                <h3>Used_car Price Prediction</h3>
-                <p>Built an end-to-end Car Price Prediction system using regression modeling.</p>
-                 <p>Applied data cleaning, one-hot encoding for categorical features, model evaluation using R² metric, and deployed the trained model with Streamlit to enable real-time user-driven price estimation.</p>
-                <div class="project-tags">
-                    <span>Python Scikit-learn,pandas</span>
-                    <span>Machine Learning </span>
-                    <span>Linear Regression model</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/hariniranjans/Used_Car-Price-Prediction" target="_blank">GitHub Repo <i class="fab fa-github"></i></a>
-                </div>
-            </div>
-            <div class="project-card card">
-                <h3>Movie Details Dashboard</h3>
-                <p>Interactive Power BI dashboard analyzing 9,800+ movies by genre, rating, revenue, and trends.</p>
-                <p>Key Insights: Action leads revenue (₹74B), Drama/Comedy dominate count, avg rating 6.37, and English films form 95%+.</p>
-                <div class="project-tags">
-                    <span>Power BI</span>
-                    <span>DAX</span>
-                    <span>Data Modeling</span>
-                    <span>Power Query</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/hariniranjans/Movie-Details-Dashboard" target="_blank">GitHub Repo <i class="fab fa-github"></i></a>
-                </div>
-            </div>
-            <div class="project-card card">
-                <h3>Retrieval Based Chatbot</h3>
-                <p>Built an intelligent chatbot for educational support using web scraping and natural language processing to assist students with academic queries.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>Web-Mining</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/hariniranjans/Edu_support_BOT" target="_blank">GitHub Repo <i class="fab fa-github"></i></a>
-                </div>
-            </div>
-             <div class="project-card card">
-                <h3>AI-enhanced Podcast Platform</h3>
-                <p>Built an AI-powered SaaS platform with text-to-speech, multi-voice AI capabilities, and automatic thumbnail generation to streamline podcast creation.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>TTS</span>
-                    <span>React</span>
-                </div>
-            </div>
-        </div>
+    <section class="container split about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Me<span>.</span></h2>
+      <div class="bio">
+        <p>I’m Hari, a data analyst and database developer based in Ernakulam, Kerala. I work on both the databases behind applications and the reports people use to make decisions.</p>
+        <p>For my podcast app, I designed the tables that connect creators to their episodes. In my retail project, I built SQL views to compare sales and profit across regions. I enjoy working out how to structure the data so the next question is easier to answer.</p>
+        <p>I studied Computer Science and Engineering at the College of Engineering Poonjar and graduated in 2025. As chair of the IEEE Signal Processing Society student branch chapter, I worked with classmates to organise technical events and workshops.</p>
       </div>
     </section>
 
-    <section id="experience">
-      <div class="container">
-        <h2>Experience</h2>
-        <div class="card">
-            <h3>Data Science Intern</h3>
-            <h4>Besant Technologies | Aug 2025 – Present</h4>
-            <ul>
-                <li>Cleaned, transformed, and structured large, complex raw datasets using advanced Excel functions and tools to ensure data accuracy and integrity.</li>
-                <li>Built and maintained interactive dashboards and reports using Pivot Tables, Pivot Charts, and slicers to visualize key performance indicators.</li>
-                <li>Performed statistical analysis on datasets to identify trends, patterns, and correlations, providing actionable insights that supported decision-making.</li>
-            </ul>
-        </div>
+    <section class="container split skills" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills &amp; Tools<span>.</span></h2>
+      <div class="skill-groups">
+        <div><span><svg aria-hidden="true"><use href="#data"/></svg></span><div><h3>Database development</h3>
+          <p>MySQL, Oracle, relational schema design, normalisation, constraints, indexes, views and stored procedures</p></div></div>
+        <div><span><svg aria-hidden="true"><use href="#query"/></svg></span><div><h3>SQL &amp; query optimisation</h3>
+          <p>Joins, subqueries, CTEs, window functions, execution plans, SQL Developer and PL/SQL Developer</p></div></div>
+        <div><span><svg aria-hidden="true"><use href="#chart"/></svg></span><div><h3>Data analysis &amp; reporting</h3>
+          <p>Power BI, Tableau, DAX, Power Query, advanced Excel, Matplotlib, Seaborn, data validation, KPI and SLA monitoring</p></div></div>
+        <div><span><svg aria-hidden="true"><use href="#code"/></svg></span><div><h3>Programming &amp; modelling</h3>
+          <p>Python, pandas, NumPy, scikit-learn, C, Streamlit, Jupyter Notebook, Linux, VS Code, GitHub</p></div></div>
       </div>
     </section>
-    
-    <section id="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <div class="card">
-                <p>I'm currently open to new opportunities and would love to hear from you. Whether you have a question or just want to connect, feel free to reach out!</p>
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=harinjn1441@gmail.com" target="_blank" class="btn btn-primary">Say Hello</a>
-            </div>
+
+    <section class="container split experience" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience<span>.</span></h2>
+      <div>
+        <div class="job"><h3>Data Analyst Intern</h3><span class="duration">Aug 2025 – May 2026</span></div>
+        <p class="employer">Besant Technologies · Bengaluru, India</p>
+        <ul>
+          <li>Worked with stakeholders to define key metrics and document how teams used their reports.</li>
+          <li>Built SQL views and stored procedures for recurring reports. Used indexes and query tuning to improve performance.</li>
+          <li>Checked reporting data with SQL and Excel and investigated unexpected changes in business metrics.</li>
+          <li>Built interactive Power BI and Excel dashboards with filters for tracking business performance over time.</li>
+        </ul>
+        <a class="btn secondary" href="./Hari_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Get in Touch<span>.</span></h2>
+        <p>I’m open to roles in database development, data analytics and business intelligence. Have a project or opportunity in mind?</p>
+        <div class="contact-actions">
+          <a class="btn primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=harinjn1441@gmail.com" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#mail"/></svg>Email Me</a>
+          <div class="mail-address">
+            <a href="mailto:harinjn1441@gmail.com">harinjn1441@gmail.com</a>
+            <button id="copy-email" aria-label="Copy email address" title="Copy email address" hidden><svg aria-hidden="true"><use href="#copy"/></svg></button>
+            <span class="copy-note" role="status"></span>
+          </div>
         </div>
+      </div>
     </section>
   </main>
-  
+
   <footer>
     <div class="container">
-        <p>© <span id="year"></span> Hari Niranjan S. All rights reserved.</p>
+      <a class="brand" href="#home" aria-label="Back to home"><img width="44" height="24" src="./assets/mark.svg" alt="HN"></a>
+      <span>© <span id="year">2026</span> Hari Niranjan S</span>
+      <a href="https://github.com/hariniranjans" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/hariniranjans" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </div>
   </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-<script type="module" src="/index.tsx"></script>
+  <dialog id="case-study" aria-labelledby="case-title">
+    <button class="close" aria-label="Close project" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="case-cover"></div>
+    <div class="case-copy">
+      <h2 id="case-title"></h2>
+      <div class="case-body"></div>
+      <div class="case-source"></div>
+    </div>
+  </dialog>
 </body>
 </html>
